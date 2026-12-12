@@ -1,0 +1,1146 @@
+{
+  "corpus_size": 2200,
+  "domain_counts": {
+    "Financial report": 1669,
+    "Laws": 531
+  },
+  "num_eval_queries": 476,
+  "num_visual_queries": 243,
+  "preprocessing_stats": {
+    "num_docs": 2200,
+    "raw_token_count": 1044930,
+    "normalized_token_count": 1045368,
+    "no_stop_token_count": 706678,
+    "final_token_count": 706678,
+    "raw_vocab_size": 89913,
+    "normalized_vocab_size": 36077,
+    "no_stop_vocab_size": 35945,
+    "final_vocab_size": 28274
+  },
+  "inverted_index_stats": {
+    "num_docs": 2200,
+    "vocab_size": 28274,
+    "total_postings": 365626,
+    "avg_doc_len": 321.22
+  },
+  "phase1_examples": {
+    "quarterly revenue growth and operating margin guidance": {
+      "bm25_top5": [
+        {
+          "doc_idx": 1646,
+          "doc_name": "siemens-healthineers_2021",
+          "page": 21,
+          "domain": "Financial report",
+          "score": 18.2668,
+          "snippet": "Siemens Healthineers Annual Report 2021 Combined management report — Business development For fiscal year 2021, Siemens Healthineers’ comparable revenue growth was 19% and therefor..."
+        },
+        {
+          "doc_idx": 550,
+          "doc_name": "NYSE_ACN_2020",
+          "page": 47,
+          "domain": "Financial report",
+          "score": 16.1343,
+          "snippet": "Table of Contents ACCENTURE 2020 FORM 10-K Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations 34 Operating expenses by category are as fo..."
+        },
+        {
+          "doc_idx": 1270,
+          "doc_name": "NYSE_WFC_2021",
+          "page": 89,
+          "domain": "Financial report",
+          "score": 13.6661,
+          "snippet": "Forward-Looking Statements This document contains forward-looking statements. In addition, we may make forward-looking statements in our other documents filed or furnished with the..."
+        },
+        {
+          "doc_idx": 497,
+          "doc_name": "NETFLIX_2015_10K",
+          "page": 20,
+          "domain": "Financial report",
+          "score": 13.4798,
+          "snippet": "Table of Contents Segment Results Domestic Streaming Segment As of/ Year Ended December 31, Change 2015 2014 2013 2015 vs. 2014 2014 vs. 2013 (in thousands, except revenue per memb..."
+        },
+        {
+          "doc_idx": 870,
+          "doc_name": "NYSE_IBM_2020",
+          "page": 30,
+          "domain": "Financial report",
+          "score": 13.434,
+          "snippet": "30 Management Discussion International Business Machines Corporation and Subsidiary Companies YEAR IN REVIEW Results of Continuing Operations Segment Details The following is an an..."
+        }
+      ],
+      "tfidf_top5": [
+        [
+          550,
+          0.1598
+        ],
+        [
+          1646,
+          0.1522
+        ],
+        [
+          889,
+          0.1475
+        ],
+        [
+          542,
+          0.1356
+        ],
+        [
+          483,
+          0.1322
+        ]
+      ]
+    },
+    "indemnification obligations and breach of contract remedies": {
+      "bm25_top5": [
+        {
+          "doc_idx": 1196,
+          "doc_name": "NYSE_TME_2021",
+          "page": 428,
+          "domain": "Financial report",
+          "score": 18.452,
+          "snippet": "8.5. 8.6. 8.7. 9.2. 10. 10.1. 10.2. The Pledgee shall be entitled to elect to exercise, simultaneously or successively, any of its breach of contract remedies; the Pledgee shall no..."
+        },
+        {
+          "doc_idx": 1177,
+          "doc_name": "NYSE_TME_2021",
+          "page": 337,
+          "domain": "Financial report",
+          "score": 17.4105,
+          "snippet": "8.1. 8.2. 8.3. 8.4. 8.5. Exercise of the Pledge The Pledgee shall issue a Notice of Default to the Pledgor for the exercise of the Pledge. Subject to the provisions of Section 7.3,..."
+        },
+        {
+          "doc_idx": 1212,
+          "doc_name": "NYSE_TME_2021",
+          "page": 536,
+          "domain": "Financial report",
+          "score": 16.7703,
+          "snippet": "7.2. 7.3. 8.1. 8.2. 8.3. 8.4. 8.5. Should there arise any event set forth in Section 7.1 or any circumstance that may result in the foregoing events, the Pledgor and Party C shall ..."
+        },
+        {
+          "doc_idx": 1284,
+          "doc_name": "NYSE_WFC_2021",
+          "page": 167,
+          "domain": "Financial report",
+          "score": 15.8838,
+          "snippet": "Note 13: Guarantees and Other Commitments (continued) WRITTEN OPTIONS We enter into certain derivative contracts that have the characteristics of a guarantee. These contracts inclu..."
+        },
+        {
+          "doc_idx": 1267,
+          "doc_name": "NYSE_WFC_2021",
+          "page": 68,
+          "domain": "Financial report",
+          "score": 14.0249,
+          "snippet": "normalized levels in 2021. These repurchased loan balances were $17.3 billion and $34.8 billion at December 31, 2021 and 2020, respectively, which included $12.9 billion and $29.9 ..."
+        }
+      ],
+      "tfidf_top5": [
+        [
+          1196,
+          0.195
+        ],
+        [
+          1177,
+          0.1751
+        ],
+        [
+          1212,
+          0.1585
+        ],
+        [
+          1284,
+          0.1385
+        ],
+        [
+          1267,
+          0.1301
+        ]
+      ]
+    },
+    "audit committee internal control compliance disclosures": {
+      "bm25_top5": [
+        {
+          "doc_idx": 1435,
+          "doc_name": "f86d073b0d735ac873a65d906ba82758",
+          "page": 4,
+          "domain": "Financial report",
+          "score": 22.6067,
+          "snippet": "REPORT ON CORPORATE GOVERNANCE Attendance at Board Meetings and at Annual General Meeting (AGM) during the financial year Director No. of Board | Attendance Meetings at last attend..."
+        },
+        {
+          "doc_idx": 1525,
+          "doc_name": "inditex_2021",
+          "page": 435,
+          "domain": "Financial report",
+          "score": 20.1184,
+          "snippet": "Inditex Annual Report 2021 | Integrated Directors’ Report Management and supervisory bodies of the Compliance System The management and supervisory bodies of the Compliance System ..."
+        },
+        {
+          "doc_idx": 1568,
+          "doc_name": "inditex_2021",
+          "page": 738,
+          "domain": "Financial report",
+          "score": 19.9846,
+          "snippet": "Inditex Annual Report 2021 | Annual Corporate Governance Report (ACGR) F.5. Supervision of the system’s operation Give information on the key features of at least: F.5.1.The activi..."
+        },
+        {
+          "doc_idx": 914,
+          "doc_name": "NYSE_MS_2020",
+          "page": 65,
+          "domain": "Financial report",
+          "score": 19.9094,
+          "snippet": "Table of Contents Risk Disclosures Morgan Stanley Board of Directors The Board has oversight of the ERM framework and is responsible for helping to ensure that our risks are manage..."
+        },
+        {
+          "doc_idx": 580,
+          "doc_name": "NYSE_AXP_2021",
+          "page": 81,
+          "domain": "Financial report",
+          "score": 19.307,
+          "snippet": "INFORMATION TECHNOLOGY We define information technology risk as the risk that events or circumstances could compromise the processing, stability, capacity, performance, or resilien..."
+        }
+      ],
+      "tfidf_top5": [
+        [
+          1525,
+          0.2591
+        ],
+        [
+          1548,
+          0.2471
+        ],
+        [
+          40,
+          0.2335
+        ],
+        [
+          986,
+          0.2304
+        ],
+        [
+          407,
+          0.2196
+        ]
+      ]
+    }
+  },
+  "boolean_examples": {
+    "revenue AND margin AND (growth OR operating)": {
+      "count": 51,
+      "sample_doc_indices": [
+        37,
+        64,
+        66,
+        115,
+        138,
+        298,
+        299,
+        352,
+        356,
+        374
+      ]
+    },
+    "(indemnification OR liability) AND breach AND NOT bankruptcy": {
+      "count": 35,
+      "sample_doc_indices": [
+        191,
+        353,
+        374,
+        457,
+        491,
+        508,
+        546,
+        567,
+        568,
+        613
+      ]
+    },
+    "cash AND flows AND operating AND NOT preliminary": {
+      "count": 190,
+      "sample_doc_indices": [
+        8,
+        13,
+        14,
+        15,
+        35,
+        47,
+        65,
+        67,
+        76,
+        86
+      ]
+    }
+  },
+  "phrase_examples": {
+    "consolidated statements of cash flows": {
+      "exact_hits": [
+        {
+          "doc_idx": 878,
+          "doc_name": "NYSE_IBM_2020",
+          "page": 83,
+          "count": 3,
+          "snippet": "Notes to Consolidated Financial Statements International Business Machines Corporation and Subsidiary Companies Derivatives are recognized in the Consolidated Balance Sheet at fair..."
+        },
+        {
+          "doc_idx": 96,
+          "doc_name": "AMAZON_2017_10K",
+          "page": 48,
+          "count": 2,
+          "snippet": "Table of Contents unearned revenue as of December 31, 2016 and 2017 . The amortization of previously unearned revenue was approximately $10.0 billion and $14.3 billion in 2016 and ..."
+        },
+        {
+          "doc_idx": 397,
+          "doc_name": "NASDAQ_TSLA_2020",
+          "page": 34,
+          "count": 2,
+          "snippet": "With the exception of the Vehicle Sales to Leasing Partners with a Resale Value Guarantee and a Buyback Option program discussed within the Automotive Leasing section below, we rec..."
+        },
+        {
+          "doc_idx": 747,
+          "doc_name": "NYSE_DHR_2020",
+          "page": 115,
+          "count": 2,
+          "snippet": "The Company has also issued foreign currency denominated long-term debt as partial hedges of its net investments in foreign operations against adverse movements in exchange rates b..."
+        },
+        {
+          "doc_idx": 1653,
+          "doc_name": "siemens-healthineers_2021",
+          "page": 46,
+          "count": 2,
+          "snippet": "Siemens Healthineers Annual Report 2021 Consolidated financial statements — Consolidated statements of cash flows B.4 Consolidated statements of cash flows Fiscal year (in millions..."
+        }
+      ]
+    },
+    "notes to consolidated financial statements": {
+      "exact_hits": [
+        {
+          "doc_idx": 383,
+          "doc_name": "NASDAQ_QCOM_2021",
+          "page": 50,
+          "count": 5,
+          "snippet": "unfavorably by 10% in our hedged foreign currency, we would incur a negligible loss. Based on forecasts at September 27, 2020, assuming the same hypothetical market conditions, we ..."
+        },
+        {
+          "doc_idx": 1,
+          "doc_name": "3M_2018_10K",
+          "page": 3,
+          "count": 2,
+          "snippet": "Table of Contents 3M COMPANY ANNUAL REPORT ON FORM 10-K For the Year Ended December 31, 2018 PARTI Item 1. Busines s. 3M Company was incorporated in 1929 under the laws of the Stat..."
+        },
+        {
+          "doc_idx": 73,
+          "doc_name": "ADOBE_2015_10K",
+          "page": 53,
+          "count": 2,
+          "snippet": "or fees on these structured repurchases. Under the terms of the agreements, there is no requirement for the financial institutions to return any portion of the prepayment to us. Th..."
+        },
+        {
+          "doc_idx": 144,
+          "doc_name": "BESTBUY_2023_10K",
+          "page": 43,
+          "count": 2,
+          "snippet": "Notes to Consolidated Financial Statements 1. Summary of Significant Accounting Policies Unless the context otherwise requires, the use of the terms “Best Buy,” “we, Best Buy Co., ..."
+        },
+        {
+          "doc_idx": 376,
+          "doc_name": "NASDAQ_QCOM_2021",
+          "page": 38,
+          "count": 2,
+          "snippet": "option. Several other owned and leased facilities are under construction totaling approximately 960 thousand additional square feet, primarily related to the construction of new fa..."
+        }
+      ]
+    },
+    "board of directors": {
+      "exact_hits": [
+        {
+          "doc_idx": 1227,
+          "doc_name": "NYSE_TM_2021",
+          "page": 32,
+          "count": 35,
+          "snippet": "Message from the President The Source of Our Value Creation: What Makes Us Toyota Members of Board of Directors and Audit & Supervisory Board Value Creation Story: Working toward t..."
+        },
+        {
+          "doc_idx": 1636,
+          "doc_name": "roche-holdings_2021",
+          "page": 176,
+          "count": 15,
+          "snippet": "Remuneration Report | Roche 4, Remuneration of the Board of Directors 4.1 Resolution and approval Remuneration of the Chairman of the Board of Directors and of members of the Board..."
+        },
+        {
+          "doc_idx": 1557,
+          "doc_name": "inditex_2021",
+          "page": 658,
+          "count": 10,
+          "snippet": "Inditex Annual Report 2021 | Annual Corporate Governance Report (ACGR) minutes of the Annual General Meeting or board meetings. Additionally, with regard to the ratification or re-..."
+        },
+        {
+          "doc_idx": 1576,
+          "doc_name": "inditex_2021",
+          "page": 779,
+          "count": 10,
+          "snippet": "Inditex Annual Report 2021 | Annual Report on Remuneration (ARR) A.1.3. Amount and nature of fixed components that are due to be accrued during the year by directors in their capac..."
+        },
+        {
+          "doc_idx": 1549,
+          "doc_name": "inditex_2021",
+          "page": 599,
+          "count": 8,
+          "snippet": "Inditex Annual Report 2021 | Annual Corporate Governance Report (ACGR) Articles of Association. Approved by the Annual General Meeting in July 2000 and amended several times. They ..."
+        }
+      ]
+    }
+  },
+  "rerank_case_studies": [
+    {
+      "query_id": "q_0020",
+      "query": "Among all in-office board members,  how many other chairmanships the person who attended the least board meetings hold on the boards of other companies?",
+      "doc_idx": 1435,
+      "doc_name": "f86d073b0d735ac873a65d906ba82758",
+      "page": 4,
+      "bm25_rank": 28,
+      "rerank_rank": 4,
+      "rank_delta": 24,
+      "ce_score": -3.0151
+    },
+    {
+      "query_id": "q_0023",
+      "query": "what is the FY2019 fixed asset turnover ratio for Activision Blizzard?",
+      "doc_idx": 44,
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "page": 69,
+      "bm25_rank": 11,
+      "rerank_rank": 3,
+      "rank_delta": 8,
+      "ce_score": 0.4236
+    },
+    {
+      "query_id": "q_0024",
+      "query": "What is the FY2017 - FY2019 3 year average of capex to revenue ratio for Activision Blizzard?Answer in units of percents and round to one decimal place.",
+      "doc_idx": 44,
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "page": 69,
+      "bm25_rank": 8,
+      "rerank_rank": 1,
+      "rank_delta": 7,
+      "ce_score": 0.6466
+    },
+    {
+      "query_id": "q_0025",
+      "query": "what is R&D to asset ratio for Activision Blizzard in FY 2019?",
+      "doc_idx": 34,
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "page": 46,
+      "bm25_rank": 25,
+      "rerank_rank": 12,
+      "rank_delta": 13,
+      "ce_score": -2.4004
+    },
+    {
+      "query_id": "q_0026",
+      "query": "what is Interest Coverage Ratio for Activsion Blizzard In F2019?",
+      "doc_idx": 52,
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "page": 113,
+      "bm25_rank": 6,
+      "rerank_rank": 1,
+      "rank_delta": 5,
+      "ce_score": -2.1038
+    }
+  ],
+  "metrics_overall": [
+    {
+      "Model": "TF-IDF (Cosine)",
+      "P@1": 0.3487,
+      "P@5": 0.1143,
+      "P@10": 0.0668,
+      "Recall@5": 0.5543,
+      "Recall@10": 0.6355,
+      "Recall@50": 0.7857,
+      "MAP@50": 0.4476,
+      "MRR": 0.4542,
+      "nDCG@5": 0.4616,
+      "nDCG@10": 0.4887,
+      "num_queries": 476
+    },
+    {
+      "Model": "BM25 (Okapi)",
+      "P@1": 0.4433,
+      "P@5": 0.1269,
+      "P@10": 0.0708,
+      "Recall@5": 0.6145,
+      "Recall@10": 0.6754,
+      "Recall@50": 0.7931,
+      "MAP@50": 0.5222,
+      "MRR": 0.5303,
+      "nDCG@5": 0.5359,
+      "nDCG@10": 0.5569,
+      "num_queries": 476
+    },
+    {
+      "Model": "Dense (MiniLM Cosine)",
+      "P@1": 0.3193,
+      "P@5": 0.1118,
+      "P@10": 0.0624,
+      "Recall@5": 0.5163,
+      "Recall@10": 0.572,
+      "Recall@50": 0.7222,
+      "MAP@50": 0.4033,
+      "MRR": 0.4143,
+      "nDCG@5": 0.4234,
+      "nDCG@10": 0.442,
+      "num_queries": 476
+    },
+    {
+      "Model": "Dense (BGE-small Cosine)",
+      "P@1": 0.4034,
+      "P@5": 0.1252,
+      "P@10": 0.0697,
+      "Recall@5": 0.5797,
+      "Recall@10": 0.6402,
+      "Recall@50": 0.7854,
+      "MAP@50": 0.4791,
+      "MRR": 0.4916,
+      "nDCG@5": 0.496,
+      "nDCG@10": 0.5162,
+      "num_queries": 476
+    },
+    {
+      "Model": "Dense (BGE-small Dot)",
+      "P@1": 0.4034,
+      "P@5": 0.1252,
+      "P@10": 0.0697,
+      "Recall@5": 0.5797,
+      "Recall@10": 0.6402,
+      "Recall@50": 0.7854,
+      "MAP@50": 0.4791,
+      "MRR": 0.4916,
+      "nDCG@5": 0.496,
+      "nDCG@10": 0.5162,
+      "num_queries": 476
+    },
+    {
+      "Model": "ColBERT (MaxSim Late Int.)",
+      "P@1": 0.3592,
+      "P@5": 0.1181,
+      "P@10": 0.066,
+      "Recall@5": 0.5539,
+      "Recall@10": 0.6089,
+      "Recall@50": 0.7854,
+      "MAP@50": 0.4501,
+      "MRR": 0.458,
+      "nDCG@5": 0.4664,
+      "nDCG@10": 0.4852,
+      "num_queries": 476
+    },
+    {
+      "Model": "BM25 + CrossEncoder",
+      "P@1": 0.4496,
+      "P@5": 0.1248,
+      "P@10": 0.0702,
+      "Recall@5": 0.5902,
+      "Recall@10": 0.6576,
+      "Recall@50": 0.7931,
+      "MAP@50": 0.5101,
+      "MRR": 0.5252,
+      "nDCG@5": 0.5214,
+      "nDCG@10": 0.5442,
+      "num_queries": 476
+    },
+    {
+      "Model": "Dense + CrossEncoder",
+      "P@1": 0.4475,
+      "P@5": 0.1303,
+      "P@10": 0.0737,
+      "Recall@5": 0.6022,
+      "Recall@10": 0.6744,
+      "Recall@50": 0.7854,
+      "MAP@50": 0.5165,
+      "MRR": 0.5302,
+      "nDCG@5": 0.5301,
+      "nDCG@10": 0.5542,
+      "num_queries": 476
+    }
+  ],
+  "metrics_financial": [
+    {
+      "Model": "TF-IDF (Cosine)",
+      "P@1": 0.2616,
+      "P@5": 0.1029,
+      "P@10": 0.064,
+      "Recall@5": 0.4937,
+      "Recall@10": 0.5974,
+      "Recall@50": 0.7907,
+      "MAP@50": 0.3745,
+      "MRR": 0.3836,
+      "nDCG@5": 0.3881,
+      "nDCG@10": 0.4227,
+      "num_queries": 344
+    },
+    {
+      "Model": "BM25 (Okapi)",
+      "P@1": 0.375,
+      "P@5": 0.1203,
+      "P@10": 0.0695,
+      "Recall@5": 0.577,
+      "Recall@10": 0.6526,
+      "Recall@50": 0.8038,
+      "MAP@50": 0.468,
+      "MRR": 0.4785,
+      "nDCG@5": 0.4835,
+      "nDCG@10": 0.5095,
+      "num_queries": 344
+    },
+    {
+      "Model": "Dense (MiniLM Cosine)",
+      "P@1": 0.2355,
+      "P@5": 0.0983,
+      "P@10": 0.0576,
+      "Recall@5": 0.4353,
+      "Recall@10": 0.5065,
+      "Recall@50": 0.6999,
+      "MAP@50": 0.3211,
+      "MRR": 0.3362,
+      "nDCG@5": 0.3395,
+      "nDCG@10": 0.3634,
+      "num_queries": 344
+    },
+    {
+      "Model": "Dense (BGE-small Cosine)",
+      "P@1": 0.3343,
+      "P@5": 0.1186,
+      "P@10": 0.0672,
+      "Recall@5": 0.5317,
+      "Recall@10": 0.5952,
+      "Recall@50": 0.7699,
+      "MAP@50": 0.415,
+      "MRR": 0.4323,
+      "nDCG@5": 0.4353,
+      "nDCG@10": 0.4567,
+      "num_queries": 344
+    },
+    {
+      "Model": "Dense (BGE-small Dot)",
+      "P@1": 0.3343,
+      "P@5": 0.1186,
+      "P@10": 0.0672,
+      "Recall@5": 0.5317,
+      "Recall@10": 0.5952,
+      "Recall@50": 0.7699,
+      "MAP@50": 0.415,
+      "MRR": 0.4323,
+      "nDCG@5": 0.4353,
+      "nDCG@10": 0.4567,
+      "num_queries": 344
+    },
+    {
+      "Model": "ColBERT (MaxSim Late Int.)",
+      "P@1": 0.2791,
+      "P@5": 0.1087,
+      "P@10": 0.0634,
+      "Recall@5": 0.4961,
+      "Recall@10": 0.5664,
+      "Recall@50": 0.7699,
+      "MAP@50": 0.3818,
+      "MRR": 0.3927,
+      "nDCG@5": 0.3985,
+      "nDCG@10": 0.4227,
+      "num_queries": 344
+    },
+    {
+      "Model": "BM25 + CrossEncoder",
+      "P@1": 0.3866,
+      "P@5": 0.1174,
+      "P@10": 0.0692,
+      "Recall@5": 0.5434,
+      "Recall@10": 0.6337,
+      "Recall@50": 0.8038,
+      "MAP@50": 0.4524,
+      "MRR": 0.4729,
+      "nDCG@5": 0.4638,
+      "nDCG@10": 0.4946,
+      "num_queries": 344
+    },
+    {
+      "Model": "Dense + CrossEncoder",
+      "P@1": 0.3866,
+      "P@5": 0.1262,
+      "P@10": 0.0744,
+      "Recall@5": 0.5659,
+      "Recall@10": 0.6599,
+      "Recall@50": 0.7699,
+      "MAP@50": 0.4634,
+      "MRR": 0.4818,
+      "nDCG@5": 0.4799,
+      "nDCG@10": 0.5114,
+      "num_queries": 344
+    }
+  ],
+  "metrics_laws": [
+    {
+      "Model": "TF-IDF (Cosine)",
+      "P@1": 0.5758,
+      "P@5": 0.1439,
+      "P@10": 0.0742,
+      "Recall@5": 0.7121,
+      "Recall@10": 0.7348,
+      "Recall@50": 0.7727,
+      "MAP@50": 0.6383,
+      "MRR": 0.6383,
+      "nDCG@5": 0.6532,
+      "nDCG@10": 0.6608,
+      "num_queries": 132
+    },
+    {
+      "Model": "BM25 (Okapi)",
+      "P@1": 0.6212,
+      "P@5": 0.1439,
+      "P@10": 0.0742,
+      "Recall@5": 0.7121,
+      "Recall@10": 0.7348,
+      "Recall@50": 0.7652,
+      "MAP@50": 0.6633,
+      "MRR": 0.6652,
+      "nDCG@5": 0.6726,
+      "nDCG@10": 0.6802,
+      "num_queries": 132
+    },
+    {
+      "Model": "Dense (MiniLM Cosine)",
+      "P@1": 0.5379,
+      "P@5": 0.147,
+      "P@10": 0.075,
+      "Recall@5": 0.7273,
+      "Recall@10": 0.7424,
+      "Recall@50": 0.7803,
+      "MAP@50": 0.6177,
+      "MRR": 0.6177,
+      "nDCG@5": 0.642,
+      "nDCG@10": 0.647,
+      "num_queries": 132
+    },
+    {
+      "Model": "Dense (BGE-small Cosine)",
+      "P@1": 0.5833,
+      "P@5": 0.1424,
+      "P@10": 0.0765,
+      "Recall@5": 0.7045,
+      "Recall@10": 0.7576,
+      "Recall@50": 0.8258,
+      "MAP@50": 0.6462,
+      "MRR": 0.6462,
+      "nDCG@5": 0.6543,
+      "nDCG@10": 0.6713,
+      "num_queries": 132
+    },
+    {
+      "Model": "Dense (BGE-small Dot)",
+      "P@1": 0.5833,
+      "P@5": 0.1424,
+      "P@10": 0.0765,
+      "Recall@5": 0.7045,
+      "Recall@10": 0.7576,
+      "Recall@50": 0.8258,
+      "MAP@50": 0.6462,
+      "MRR": 0.6462,
+      "nDCG@5": 0.6543,
+      "nDCG@10": 0.6713,
+      "num_queries": 132
+    },
+    {
+      "Model": "ColBERT (MaxSim Late Int.)",
+      "P@1": 0.5682,
+      "P@5": 0.1424,
+      "P@10": 0.0727,
+      "Recall@5": 0.7045,
+      "Recall@10": 0.7197,
+      "Recall@50": 0.8258,
+      "MAP@50": 0.6282,
+      "MRR": 0.6282,
+      "nDCG@5": 0.6433,
+      "nDCG@10": 0.6481,
+      "num_queries": 132
+    },
+    {
+      "Model": "BM25 + CrossEncoder",
+      "P@1": 0.6136,
+      "P@5": 0.1439,
+      "P@10": 0.0727,
+      "Recall@5": 0.7121,
+      "Recall@10": 0.7197,
+      "Recall@50": 0.7652,
+      "MAP@50": 0.6604,
+      "MRR": 0.6617,
+      "nDCG@5": 0.6713,
+      "nDCG@10": 0.6735,
+      "num_queries": 132
+    },
+    {
+      "Model": "Dense + CrossEncoder",
+      "P@1": 0.6061,
+      "P@5": 0.1409,
+      "P@10": 0.072,
+      "Recall@5": 0.697,
+      "Recall@10": 0.7121,
+      "Recall@50": 0.8258,
+      "MAP@50": 0.655,
+      "MRR": 0.6563,
+      "nDCG@5": 0.6608,
+      "nDCG@10": 0.6657,
+      "num_queries": 132
+    }
+  ],
+  "vocabulary_mismatch_cases": [
+    {
+      "query_id": "q_0397",
+      "query": "How many regions are listed on the document's cover?",
+      "domain": "Laws",
+      "bm25_first_hit_rank": 999,
+      "dense_first_hit_rank": 1,
+      "lexical_overlap_ratio": 0.0,
+      "missing_query_terms": [
+        "cover",
+        "document",
+        "list",
+        "mani",
+        "region"
+      ],
+      "relevant_doc_snippet": "LAW LIBRARY  LIBRARY OF CONGRESS  Administration of Land Ports of Entry  Brazil ¢ Canada * Chile * China ¢ Finland * Greece Ireland ¢ Israel * Mexico * Russian Federation Turkey * United Kingdom  August 2023  LL File No. 2023-022459 LRA-D-PUB-002642  The Law Library of Congress, Global Legal Research Directorate (202) 707-5080 * law@loc.gov * http:"
+    },
+    {
+      "query_id": "q_0066",
+      "query": "What is Amazon's FY2017 days payable outstanding (DPO)?Round your answer to two decimal places.",
+      "domain": "Financial report",
+      "bm25_first_hit_rank": 999,
+      "dense_first_hit_rank": 2,
+      "lexical_overlap_ratio": 0.0,
+      "missing_query_terms": [
+        "amazon",
+        "answer",
+        "day",
+        "decim",
+        "dpo",
+        "fy2017",
+        "outstand",
+        "payabl",
+        "place",
+        "round",
+        "two"
+      ],
+      "relevant_doc_snippet": "Table of Contents  AMAZON.COM, INC.  CONSOLIDATED STATEMENTS OF OPERATIONS (in millions, except per share data)  Year Ended December 31,  2015 2016 2017 Net product sales $ 79,268 $ 94,665 $ 118,573 Net service sales 27,738 41,322 59,293 Total net sales 107,006 135,987 177,866 Operating expenses: Cost of sales 71,651 88,265 111,934 Fulfillment 13,4"
+    },
+    {
+      "query_id": "q_0060",
+      "query": "What is  cash conversion cycle in FY2021 for Nike? Round your answer to two decimal places.",
+      "domain": "Financial report",
+      "bm25_first_hit_rank": 999,
+      "dense_first_hit_rank": 1,
+      "lexical_overlap_ratio": 0.1,
+      "missing_query_terms": [
+        "answer",
+        "cash",
+        "convers",
+        "cycl",
+        "decim",
+        "fy2021",
+        "place",
+        "round",
+        "two"
+      ],
+      "relevant_doc_snippet": "Table of Contents  NIKE, INC.  CONSOLIDATED STATEMENTS OF INCOME  YEAR ENDED MAY 31,  (In millions, except per share data) 2021 2020 2019 Revenues $ 44,538 $ 37,403 $ 39,117 Cost of sales 24,576 21,162 21,643  Gross profit 19,962 16,241 17,474 Demand creation expense 3,114 3,592 3,753 Operating overhead expense 9,911 9,534 8,949  Total selling and "
+    },
+    {
+      "query_id": "q_0063",
+      "query": "What is quick ratio cycle in FY2021 for Nike? Round your answer to two decimal places.",
+      "domain": "Financial report",
+      "bm25_first_hit_rank": 999,
+      "dense_first_hit_rank": 2,
+      "lexical_overlap_ratio": 0.1,
+      "missing_query_terms": [
+        "answer",
+        "cycl",
+        "decim",
+        "fy2021",
+        "place",
+        "quick",
+        "ratio",
+        "round",
+        "two"
+      ],
+      "relevant_doc_snippet": "Table of Contents  NIKE, INC.  CONSOLIDATED BALANCE SHEETS  MAY 31, (In millions) 2021 2020 ASSETS Current assets: Cash and equivalents 9,889 $ 8,348 Short-term investments 3,587 439 Accounts receivable, net 4,463 2,749 Inventories 6,854 7,367 Prepaid expenses and other current assets 1,498 1,653 Total current assets 26,291 20,556 Property, plant a"
+    },
+    {
+      "query_id": "q_0067",
+      "query": "what is Amazon's FY2017 Operating Profit Margin Before Depreciation? round your answer to three decimal",
+      "domain": "Financial report",
+      "bm25_first_hit_rank": 999,
+      "dense_first_hit_rank": 2,
+      "lexical_overlap_ratio": 0.1,
+      "missing_query_terms": [
+        "amazon",
+        "answer",
+        "decim",
+        "fy2017",
+        "margin",
+        "oper",
+        "profit",
+        "round",
+        "three"
+      ],
+      "relevant_doc_snippet": "Table of Contents  Property and equipment, net by segment is as follows (in millions):  December 31, 2015 2016 2017 North America $ 6,707 $ 10,143 $ 20,401 International 2,266 3,448 7,425 AWS 8,356 10,300 14,885 Corporate 4,509 5,223 6,155 Consolidated $ 21,838 $ 29,114 $ 48,866  Total net additions to property and equipment by segment are as follo"
+    },
+    {
+      "query_id": "q_0056",
+      "query": "what is the FY2021 inventory turnover ratio for Nike?Round your answer to two decimal places.",
+      "domain": "Financial report",
+      "bm25_first_hit_rank": 37,
+      "dense_first_hit_rank": 1,
+      "lexical_overlap_ratio": 0.1,
+      "missing_query_terms": [
+        "answer",
+        "decim",
+        "fy2021",
+        "inventori",
+        "place",
+        "ratio",
+        "round",
+        "turnov",
+        "two"
+      ],
+      "relevant_doc_snippet": "Table of Contents  NIKE, INC.  CONSOLIDATED STATEMENTS OF INCOME  YEAR ENDED MAY 31,  (In millions, except per share data) 2021 2020 2019 Revenues $ 44,538 $ 37,403 $ 39,117 Cost of sales 24,576 21,162 21,643  Gross profit 19,962 16,241 17,474 Demand creation expense 3,114 3,592 3,753 Operating overhead expense 9,911 9,534 8,949  Total selling and "
+    }
+  ],
+  "multimodal_overall": [
+    {
+      "Model": "Text-Only (BM25)",
+      "P@1": 0.4433,
+      "P@5": 0.1269,
+      "P@10": 0.0708,
+      "Recall@5": 0.6145,
+      "Recall@10": 0.6754,
+      "Recall@50": 0.7931,
+      "MAP@50": 0.5222,
+      "MRR": 0.5303,
+      "nDCG@5": 0.5359,
+      "nDCG@10": 0.5569,
+      "num_queries": 476
+    },
+    {
+      "Model": "Text-Only (BGE Dense)",
+      "P@1": 0.4034,
+      "P@5": 0.1252,
+      "P@10": 0.0697,
+      "Recall@5": 0.5797,
+      "Recall@10": 0.6402,
+      "Recall@50": 0.7854,
+      "MAP@50": 0.4791,
+      "MRR": 0.4916,
+      "nDCG@5": 0.496,
+      "nDCG@10": 0.5162,
+      "num_queries": 476
+    },
+    {
+      "Model": "Image-Only (CLIP ViT-B/32)",
+      "P@1": 0.0315,
+      "P@5": 0.013,
+      "P@10": 0.0078,
+      "Recall@5": 0.0588,
+      "Recall@10": 0.0662,
+      "Recall@50": 0.1866,
+      "MAP@50": 0.0452,
+      "MRR": 0.0491,
+      "nDCG@5": 0.0448,
+      "nDCG@10": 0.0476,
+      "num_queries": 476
+    },
+    {
+      "Model": "Early Fusion (BGE+CLIP)",
+      "P@1": 0.416,
+      "P@5": 0.1265,
+      "P@10": 0.0697,
+      "Recall@5": 0.5833,
+      "Recall@10": 0.6411,
+      "Recall@50": 0.7887,
+      "MAP@50": 0.4905,
+      "MRR": 0.5025,
+      "nDCG@5": 0.5051,
+      "nDCG@10": 0.5245,
+      "num_queries": 476
+    },
+    {
+      "Model": "Late Fusion (BGE+CLIP)",
+      "P@1": 0.4013,
+      "P@5": 0.1277,
+      "P@10": 0.0689,
+      "Recall@5": 0.59,
+      "Recall@10": 0.6331,
+      "Recall@50": 0.7687,
+      "MAP@50": 0.4817,
+      "MRR": 0.4934,
+      "nDCG@5": 0.5018,
+      "nDCG@10": 0.5163,
+      "num_queries": 476
+    }
+  ],
+  "multimodal_visual_subset": [
+    {
+      "Model": "Text-Only (BM25)",
+      "P@1": 0.3292,
+      "P@5": 0.1111,
+      "P@10": 0.0671,
+      "Recall@5": 0.5288,
+      "Recall@10": 0.6235,
+      "Recall@50": 0.7922,
+      "MAP@50": 0.4238,
+      "MRR": 0.4373,
+      "nDCG@5": 0.4358,
+      "nDCG@10": 0.4686,
+      "num_queries": 243
+    },
+    {
+      "Model": "Text-Only (BGE Dense)",
+      "P@1": 0.3169,
+      "P@5": 0.1218,
+      "P@10": 0.0695,
+      "Recall@5": 0.5319,
+      "Recall@10": 0.5998,
+      "Recall@50": 0.7647,
+      "MAP@50": 0.4024,
+      "MRR": 0.4252,
+      "nDCG@5": 0.4274,
+      "nDCG@10": 0.4505,
+      "num_queries": 243
+    },
+    {
+      "Model": "Image-Only (CLIP ViT-B/32)",
+      "P@1": 0.037,
+      "P@5": 0.0173,
+      "P@10": 0.0111,
+      "Recall@5": 0.0741,
+      "Recall@10": 0.0885,
+      "Recall@50": 0.2236,
+      "MAP@50": 0.0563,
+      "MRR": 0.0638,
+      "nDCG@5": 0.0564,
+      "nDCG@10": 0.0619,
+      "num_queries": 243
+    },
+    {
+      "Model": "Early Fusion (BGE+CLIP)",
+      "P@1": 0.3333,
+      "P@5": 0.1226,
+      "P@10": 0.0695,
+      "Recall@5": 0.5309,
+      "Recall@10": 0.5988,
+      "Recall@50": 0.7795,
+      "MAP@50": 0.4194,
+      "MRR": 0.4411,
+      "nDCG@5": 0.4383,
+      "nDCG@10": 0.4616,
+      "num_queries": 243
+    },
+    {
+      "Model": "Late Fusion (BGE+CLIP)",
+      "P@1": 0.3416,
+      "P@5": 0.1251,
+      "P@10": 0.0687,
+      "Recall@5": 0.5412,
+      "Recall@10": 0.5885,
+      "Recall@50": 0.7651,
+      "MAP@50": 0.4217,
+      "MRR": 0.4437,
+      "nDCG@5": 0.4446,
+      "nDCG@10": 0.4606,
+      "num_queries": 243
+    }
+  ],
+  "phase5_query": "Find documents showing year-over-year net income trends with supporting financial chart evidence.",
+  "phase5_late_fusion_top5": [
+    {
+      "rank": 1,
+      "doc_idx": 547,
+      "doc_name": "NYSE_ACN_2020",
+      "page": 40,
+      "domain": "Financial report",
+      "fused_score": 0.941,
+      "text_score_norm": 0.9776,
+      "image_score_norm": 0.886,
+      "snippet": "Table of Contents ACCENTURE 2020 FORM 10-K Item 5. Market for Registrant's Common Equity, Related Shareholder Matters and Issuer Purchases of Equity Securities 27 Item 6. Selected Financial Data The data for fiscal 2020,..."
+    },
+    {
+      "rank": 2,
+      "doc_idx": 768,
+      "doc_name": "NYSE_HDB_2021",
+      "page": 57,
+      "domain": "Financial report",
+      "fused_score": 0.922,
+      "text_score_norm": 0.9299,
+      "image_score_norm": 0.91,
+      "snippet": "| Lull 10 Year Financial Highlights 2011-2012 2012-2013 2013-2014 2014-2015 Interest income 27,874.19 35,064.87 41,135.53 48,469.91 Interest expense 14,989.58 19,253.75 22,652.90 26,074.23 Net interest income 12,884.61 1..."
+    },
+    {
+      "rank": 3,
+      "doc_idx": 573,
+      "doc_name": "NYSE_AXP_2021",
+      "page": 51,
+      "domain": "Financial report",
+      "fused_score": 0.903,
+      "text_score_norm": 1.0,
+      "image_score_norm": 0.7576,
+      "snippet": "CONSOLIDATED RESULTS OF OPERATIONS Refer to the “Glossary of Selected Terminology” for the definitions of certain key terms used in this section. The discussions in the “Financial Highlights”, “Consolidated Results of Op..."
+    },
+    {
+      "rank": 4,
+      "doc_idx": 1261,
+      "doc_name": "NYSE_WFC_2021",
+      "page": 44,
+      "domain": "Financial report",
+      "fused_score": 0.9006,
+      "text_score_norm": 0.9487,
+      "image_score_norm": 0.8283,
+      "snippet": "economic life of the leased asset. For additional information on the accounting for impairment of operating lease assets, see Note 1 (Summary of Significant Accounting Policies) and Note 5 (Leasing Activity) to Financial..."
+    },
+    {
+      "rank": 5,
+      "doc_idx": 354,
+      "doc_name": "NASDAQ_COST_2022",
+      "page": 25,
+      "domain": "Financial report",
+      "fused_score": 0.8886,
+      "text_score_norm": 0.906,
+      "image_score_norm": 0.8625,
+      "snippet": "Performance Graph The following graph compares the cumulative total shareholder return assuming reinvestment of dividends on an investment of $100 in Costco common stock, S&P 500 Index, and the S&P 500 Retail Index over ..."
+    }
+  ],
+  "phase5_early_fusion_top5": [
+    {
+      "doc_idx": 547,
+      "doc_name": "NYSE_ACN_2020",
+      "page": 40,
+      "score": 0.5217
+    },
+    {
+      "doc_idx": 573,
+      "doc_name": "NYSE_AXP_2021",
+      "page": 51,
+      "score": 0.5162
+    },
+    {
+      "doc_idx": 768,
+      "doc_name": "NYSE_HDB_2021",
+      "page": 57,
+      "score": 0.513
+    },
+    {
+      "doc_idx": 582,
+      "doc_name": "NYSE_AXP_2021",
+      "page": 100,
+      "score": 0.5108
+    },
+    {
+      "doc_idx": 1261,
+      "doc_name": "NYSE_WFC_2021",
+      "page": 44,
+      "score": 0.5106
+    }
+  ],
+  "elapsed_seconds": 539.81
+}

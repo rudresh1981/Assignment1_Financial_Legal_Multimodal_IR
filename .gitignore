@@ -1,0 +1,24 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+
+# Hugging Face/model caches
+.cache/
+huggingface_cache/
+
+# Generated local benchmark cache
+data/*.parquet
+data/finlegal_queries.json

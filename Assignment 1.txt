@@ -1,0 +1,157 @@
+Assignment 1: Enterprise Knowledge Retrieval for Financial & Legal Intelligence
+
+Industry Context
+
+A financial and legal advisory firm has thousands of annual reports, SEC filings, regulatory disclosures, contract clauses, audit summaries, and embedded financial charts or scanned document pages. Analysts and legal associates struggle to retrieve relevant evidence quickly.
+
+Build a hybrid multimodal retrieval system that retrieves the most relevant documents for financial and legal queries.
+
+Problem Statement
+
+Design and implement a Financial & Legal Enterprise Search Engine capable of retrieving relevant multimodal documents from a corporate and regulatory knowledge base.
+
+The system must support:
+
+Phase 1: Classical IR
+
+·         Document preprocessing:
+
+·         tokenization
+
+·         normalization
+
+·         stopword removal
+
+·         stemming/lemmatization
+
+·         Create:
+
+·         Inverted index
+
+·         Positional index
+
+·         Implement:
+
+·         Boolean retrieval
+
+·         TF-IDF vector retrieval
+
+·         BM25 ranking
+
+·         Example queries (Draft your Own):
+
+·         “quarterly revenue growth and operating margin guidance”
+
+·         “indemnification obligations and breach of contract remedies”
+
+·         Phrase query:
+
+·         “consolidated statements of cash flows”
+
+Phase 2: Dense Retrieval
+
+·         Implement and compare:
+
+·         Sparse Retrieval
+
+·         BM25
+
+vs.
+
+·         Dense Retrieval
+
+·         DPR or Sentence-BERT embeddings
+
+·         ColBERT-style late interaction (conceptual or implementation)
+
+·         Perform:
+
+·         cosine similarity
+
+·         dot-product retrieval
+
+·         top-k ranking
+
+Phase 3: Re-ranking
+
+·         Implement a two-stage retrieval pipeline:
+
+·         Stage 1: retrieve top 50 docs using BM25 or dense retrieval
+
+·         Stage 2: re-rank using a cross encoder
+
+·         Compare:
+
+·         Before reranking
+
+·         After reranking
+
+Phase 4: Evaluation
+
+·         Evaluate using:
+
+·         Precision@k
+
+·         Recall
+
+·         MAP
+
+·         MRR
+
+·         nDCG
+
+·         Analyze:
+
+·         Which retrieval model performs best?
+
+·         Vocabulary mismatch problem
+
+·         Why dense retrieval helps.
+
+Phase 5: Multimodal Extension
+
+·         Include:
+
+·         Text
+
+·         Financial reports, SEC filings, and legal document passages
+
+·         Image
+
+·         Document page renders, financial tables, and earnings charts
+
+·         Implement:
+
+·         Modality-specific embeddings
+
+·         Early fusion or late fusion retrieval
+
+·         Query:
+
+·         “Find documents showing year-over-year net income trends with supporting financial chart evidence.”
+
+Code Fragment to read and Download Dataset
+
+·         Source :
+
+·         https://huggingface.co/datasets/MMDocIR/MMDocIR_Train_Dataset (load via Hugging Face datasets library: load_dataset('MMDocIR/MMDocIR_Train_Dataset'))
+
+Rubric
+
+Component
+
+Marks
+
+Text preprocessing + indexing 2
+
+Boolean + BM25 retrieval 2
+
+Dense retrieval  2
+
+Re-ranking 1
+
+Evaluation (MAP/nDCG/MRR) 2
+
+Analysis/report quality 1
+
+ 
